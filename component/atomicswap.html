@@ -40,10 +40,10 @@
         <v-ons-input v-model="secretHash" placeholder="secretHash"></v-ons-input>
       </v-ons-list-item>
       <v-ons-list-item>
-        <v-ons-input v-model="pubKeyWithSecret" placeholder="pubKeyWithSecret"></v-ons-input>
+        <v-ons-input v-model="addressWithSecret" placeholder="pubKeyWithSecret"></v-ons-input>
       </v-ons-list-item>
       <v-ons-list-item>
-        <v-ons-input v-model="pubKeyWOSecret" placeholder="pubKeyWOSecret"></v-ons-input>
+        <v-ons-input v-model="addressWOSecret" placeholder="pubKeyWOSecret"></v-ons-input>
       </v-ons-list-item>
       <v-ons-list-item>
         <v-ons-button modifier="large" @click="generateP2SH">Get Address</v-ons-button>
@@ -73,8 +73,12 @@
         <v-ons-button modifier="large" @click="signTx">Let's go.</v-ons-button>
       </v-ons-list-item>
       <v-ons-list-item>
+        <v-ons-button modifier="large" @click="signRefundTx">Refund</v-ons-button>
+      </v-ons-list-item>
+      <v-ons-list-item>
         <textarea :value="signedTx"></textarea>
       </v-ons-list-item>
+
     </v-ons-list>
     
   </div>
