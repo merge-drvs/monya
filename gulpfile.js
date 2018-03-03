@@ -121,5 +121,6 @@ gulp.task("serviceWorker", function(cb) {
       "<!--t:Timestamp-->":JSON.parse(request('GET', 'https://mona.monya.ga/insight-api-monacoin/sync').getBody('utf8')).height,
       "<!--t:Caches-->":files.join(",")
     }
-  })).pipe(gulp.dest("./dist"))
-});
+  })).pipe(minify({}))
+           .pipe(gulp.dest("./dist"))
+          });
