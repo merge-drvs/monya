@@ -61,7 +61,7 @@ module.exports = {
       uglifyOptions:{
         mangle:{
           safari10: true,
-          reserved:['BigInteger','ECPair','Point']
+          reserved:['BigInteger','ECPair','Point','RippledError']
         }
       }
     })
